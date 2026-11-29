@@ -288,9 +288,6 @@ section {
   display: flex;
   gap: var(--space-3);
 }
-.mobile-nav-action {
-  display: none;
-}
 .primary-nav a {
   font-size: 0.95rem;
   font-weight: 700;
@@ -1089,9 +1086,6 @@ section {
     flex-direction: column;
     gap: var(--space-2);
     width: 100%;
-  }
-  .mobile-nav-action {
-    display: list-item;
   }
   .primary-nav a {
     display: block;
